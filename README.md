@@ -2,7 +2,7 @@
 
 Building local-first software, distributed systems, and native tools.
 
-[ayushwrites.com](https://ayushwrites.com) · [Ayushr.in@proton.me](mailto:Ayushr.in@proton.me)
+[ayushwrites.com](https://ayush-rdev.github.io/MyBlog/) · [Ayushr.in@proton.me](mailto:Ayushr.in@proton.me)
 
 ---
 
