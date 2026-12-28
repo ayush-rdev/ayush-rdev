@@ -22,13 +22,10 @@ Building local-first software, distributed systems, and native tools.
 
 - **[kalideck](https://github.com/ayush-rdev/kalideck)** — Self-hosted web console for Kali Linux labs with live terminals, Docker, and VPN/Tor routing. `Python` `WebSockets` `Docker`
 - **[omarchy-macos-theme](https://github.com/ayush-rdev/omarchy-macos-theme)** — macOS Sequoia dark theme for Omarchy & Hyprland. `Hyprland` `Wayland` `CSS`
-- **[omarchy-hacker-theme](https://github.com/ayush-rdev/omarchy-hacker-theme)** — Dark cyberpunk theme for Omarchy & Hyprland with 4K/5K wallpapers. `Hyprland` `Wayland`
 - **[ayushwrites](https://github.com/ayush-rdev/ayushwrites)** — Personal site and essays on systems, engineering, and philosophy. `Astro` `TypeScript`
 
 ---
 
 <div align="center">
-  <img src="./orbital_recon.gif" alt="Orbital Recon" width="720" />
-  <br/><br/>
   <sub><i>ASCEND 🩵</i></sub>
 </div>
